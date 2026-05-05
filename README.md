@@ -32,6 +32,3 @@ Pin assignments and full setup details are in the report.
 
 ## Authors
 Aiden McHugh
-
-- [Your Name]
-- [Partner's Name]
